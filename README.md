@@ -191,3 +191,6 @@ Predictive Analytics
 ⭐ Thanks for visiting my profile ⭐
 
 </h2>
+<p align="center">
+<img width="100%" src="https://media.giphy.com/media/ZVik7pBtu9dNS/giphy.gif">
+</p>
