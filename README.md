@@ -1,56 +1,17 @@
-💫 About Me:
-🚀 About Me
+# 💫 About Me:
+## 🚀 About Me<br><br>🔭 **I'm currently working on**<br>- Explainable AI-based Just-In-Time Software Defect Prediction using XGBoost & SHAP<br>- AI-powered applications using Python and Streamlit<br><br>👯 **I'm looking to collaborate on**<br>- Machine Learning<br>- Deep Learning<br>- Computer Vision<br>- NLP<br>- Open Source AI Projects<br><br>🤝 **I'm looking for help with**<br>- Large-scale AI systems<br>- MLOps<br>- Cloud Deployment (AWS/Azure/GCP)<br>- Research collaborations<br><br>🌱 **I'm currently learning**<br>- Deep Learning<br>- MLOps<br>- FastAPI<br>- Docker<br>- LLM Applications<br>- System Design<br><br>💬 **Ask me about**<br>- Python<br>- Machine Learning<br>- Scikit-learn<br>- Streamlit<br>- Data Science<br>- Face Recognition<br>- Explainable AI (XAI)<br><br>📄 **Research**<br>- Published research paper on an AI-based Face Recognition Attendance System (IJEDR 2026)<br><br>🏆 **Achievements**<br>- 🥇 1st Prize – BIT Mesra Hackathon<br>- 📚 Research Intern at BIT Mesra<br>- 🎓 MCA Student (CGPA: 8.15)<br><br>📫 **Reach me**<br>- Email: **bishnukrbit2003@gmail.com**<br>- LinkedIn: **linkedin.com/in/bishnu-kr/**<br><br>⚡ **Fun fact**<br>I enjoy transforming AI research ideas into practical applications that solve real-world problems.
 
-🔭 I’m currently working on
-- Explainable AI-based Just-In-Time Software Defect Prediction using XGBoost & SHAP
-- AI-powered applications using Python and Streamlit
 
-👯 I’m looking to collaborate on
-- Machine Learning
-- Deep Learning
-- Computer Vision
-- NLP
-- Open Source AI Projects
+## 🌐 Socials:
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/bishnu-kr/) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:bishnukrbit2003@gmail.com) 
 
-🤝 I’m looking for help with
-- Large-scale AI systems
-- MLOps
-- Cloud Deployment (AWS/Azure/GCP)
-- Research collaborations
+# 💻 Tech Stack:
+![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Anaconda](https://img.shields.io/badge/Anaconda-%2344A833.svg?style=for-the-badge&logo=anaconda&logoColor=white) ![Flask](https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi) ![Apache Tomcat](https://img.shields.io/badge/apache%20tomcat-%23F8DC75.svg?style=for-the-badge&logo=apache-tomcat&logoColor=black) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Keras](https://img.shields.io/badge/Keras-%23D00000.svg?style=for-the-badge&logo=Keras&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![mlflow](https://img.shields.io/badge/mlflow-%23d9ead3.svg?style=for-the-badge&logo=numpy&logoColor=blue) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![Plotly](https://img.shields.io/badge/Plotly-%233F4F75.svg?style=for-the-badge&logo=plotly&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![Scipy](https://img.shields.io/badge/SciPy-%230C55A5.svg?style=for-the-badge&logo=scipy&logoColor=%white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![Fastlane](https://img.shields.io/badge/fastlane-%2382bd4e.svg?style=for-the-badge&logo=fastlane&logoColor=black) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
+# 📊 GitHub Stats:
+![](https://github-readme-stats.shion.dev/api?username=Bishnu0001&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
+![](https://streak-stats.demolab.com/?user=Bishnu0001&theme=dark&hide_border=false)<br/>
 
-🌱 I’m currently learning
-- Deep Learning
-- MLOps
-- FastAPI
-- Docker
-- LLM Applications
-- System Design
+---
+[![](https://komarev.com/ghpvc/?username=Bishnu0001&icon=0&color=0)](https://visitcount.itsvg.in)
 
-💬 Ask me about
-- Python
-- Machine Learning
-- Scikit-learn
-- Streamlit
-- Data Science
-- Face Recognition
-- Explainable AI (XAI)
-
-📄 Research
-- Published research paper on an AI-based Face Recognition Attendance System (IJEDR 2026)
-
-🏆 Achievements
-- 🥇 1st Prize – BIT Mesra Hackathon
-- 📚 Research Intern at BIT Mesra
-- 🎓 MCA Student (CGPA: 8.15)
-
-📫 Reach me
-- Email: bishnukrbit2003@gmail.com
-- LinkedIn: linkedin.com/in/bishnu-kr/
-
-⚡ Fun fact
-I enjoy transforming AI research ideas into practical applications that solve real-world problems.
-🌐 Socials:
-LinkedIn email
-
-💻 Tech Stack:
-Python Java C Vercel Netlify AWS Anaconda Flask FastAPI Apache Tomcat MySQL Canva Keras Matplotlib mlflow NumPy Pandas Plotly PyTorch scikit-learn Scipy TensorFlow Git Fastlane Docker
+<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
