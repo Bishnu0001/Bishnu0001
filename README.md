@@ -1,16 +1,56 @@
-## Hi there 👋
+💫 About Me:
+🚀 About Me
 
-<!--
-**Bishnu0001/Bishnu0001** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🔭 I’m currently working on
+- Explainable AI-based Just-In-Time Software Defect Prediction using XGBoost & SHAP
+- AI-powered applications using Python and Streamlit
 
-Here are some ideas to get you started:
+👯 I’m looking to collaborate on
+- Machine Learning
+- Deep Learning
+- Computer Vision
+- NLP
+- Open Source AI Projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🤝 I’m looking for help with
+- Large-scale AI systems
+- MLOps
+- Cloud Deployment (AWS/Azure/GCP)
+- Research collaborations
+
+🌱 I’m currently learning
+- Deep Learning
+- MLOps
+- FastAPI
+- Docker
+- LLM Applications
+- System Design
+
+💬 Ask me about
+- Python
+- Machine Learning
+- Scikit-learn
+- Streamlit
+- Data Science
+- Face Recognition
+- Explainable AI (XAI)
+
+📄 Research
+- Published research paper on an AI-based Face Recognition Attendance System (IJEDR 2026)
+
+🏆 Achievements
+- 🥇 1st Prize – BIT Mesra Hackathon
+- 📚 Research Intern at BIT Mesra
+- 🎓 MCA Student (CGPA: 8.15)
+
+📫 Reach me
+- Email: bishnukrbit2003@gmail.com
+- LinkedIn: linkedin.com/in/bishnu-kr/
+
+⚡ Fun fact
+I enjoy transforming AI research ideas into practical applications that solve real-world problems.
+🌐 Socials:
+LinkedIn email
+
+💻 Tech Stack:
+Python Java C Vercel Netlify AWS Anaconda Flask FastAPI Apache Tomcat MySQL Canva Keras Matplotlib mlflow NumPy Pandas Plotly PyTorch scikit-learn Scipy TensorFlow Git Fastlane Docker
