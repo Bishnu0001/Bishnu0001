@@ -1,17 +1,193 @@
-# 💫 About Me:
-## 🚀 About Me<br><br>🔭 **I'm currently working on**<br>- Explainable AI-based Just-In-Time Software Defect Prediction using XGBoost & SHAP<br>- AI-powered applications using Python and Streamlit<br><br>👯 **I'm looking to collaborate on**<br>- Machine Learning<br>- Deep Learning<br>- Computer Vision<br>- NLP<br>- Open Source AI Projects<br><br>🤝 **I'm looking for help with**<br>- Large-scale AI systems<br>- MLOps<br>- Cloud Deployment (AWS/Azure/GCP)<br>- Research collaborations<br><br>🌱 **I'm currently learning**<br>- Deep Learning<br>- MLOps<br>- FastAPI<br>- Docker<br>- LLM Applications<br>- System Design<br><br>💬 **Ask me about**<br>- Python<br>- Machine Learning<br>- Scikit-learn<br>- Streamlit<br>- Data Science<br>- Face Recognition<br>- Explainable AI (XAI)<br><br>📄 **Research**<br>- Published research paper on an AI-based Face Recognition Attendance System (IJEDR 2026)<br><br>🏆 **Achievements**<br>- 🥇 1st Prize – BIT Mesra Hackathon<br>- 📚 Research Intern at BIT Mesra<br>- 🎓 MCA Student (CGPA: 8.15)<br><br>📫 **Reach me**<br>- Email: **bishnukrbit2003@gmail.com**<br>- LinkedIn: **linkedin.com/in/bishnu-kr/**<br><br>⚡ **Fun fact**<br>I enjoy transforming AI research ideas into practical applications that solve real-world problems.
+<h1 align="center">
+Hi 👋, I'm Bishnu Kumar
+</h1>
 
+<h3 align="center">
+AI Engineer • Research Intern @ BIT Mesra • MCA Student • Machine Learning Enthusiast
+</h3>
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/bishnu-kr/) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:bishnukrbit2003@gmail.com) 
-
-# 💻 Tech Stack:
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Anaconda](https://img.shields.io/badge/Anaconda-%2344A833.svg?style=for-the-badge&logo=anaconda&logoColor=white) ![Flask](https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi) ![Apache Tomcat](https://img.shields.io/badge/apache%20tomcat-%23F8DC75.svg?style=for-the-badge&logo=apache-tomcat&logoColor=black) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Keras](https://img.shields.io/badge/Keras-%23D00000.svg?style=for-the-badge&logo=Keras&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![mlflow](https://img.shields.io/badge/mlflow-%23d9ead3.svg?style=for-the-badge&logo=numpy&logoColor=blue) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![Plotly](https://img.shields.io/badge/Plotly-%233F4F75.svg?style=for-the-badge&logo=plotly&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![Scipy](https://img.shields.io/badge/SciPy-%230C55A5.svg?style=for-the-badge&logo=scipy&logoColor=%white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![Fastlane](https://img.shields.io/badge/fastlane-%2382bd4e.svg?style=for-the-badge&logo=fastlane&logoColor=black) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=Bishnu0001&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=Bishnu0001&theme=dark&hide_border=false)<br/>
+<p align="center">
+<img src="https://readme-typing-svg.herokuapp.com?font=Poppins&size=28&duration=3000&pause=1000&color=00F72D&center=true&vCenter=true&width=800&lines=Artificial+Intelligence+Engineer;Machine+Learning+Developer;Research+Intern+at+BIT+Mesra;Published+Research+Author;Computer+Vision+%7C+NLP+%7C+Deep+Learning;Always+Learning+New+Technologies" />
+</p>
 
 ---
-[![](https://komarev.com/ghpvc/?username=Bishnu0001&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+# 💫 About Me
+
+<img align="right" width="320" src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExdjQ5cnM4ZnNoNWl4Nm9ld3FjNmIwaWFtb3V2dGQ3a25vb3hwbGNsYiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/l378c04F2fjeZ7vH2/giphy.gif">
+
+🔭 Currently working on
+
+- Explainable AI-based Software Defect Prediction
+- XGBoost + SHAP
+- Machine Learning Research
+
+🌱 Currently Learning
+
+- Deep Learning
+- MLOps
+- FastAPI
+- Docker
+- LLM Applications
+
+👯 Looking to collaborate on
+
+- AI
+- Machine Learning
+- Open Source
+- Computer Vision
+
+💬 Ask me about
+
+- Python
+- Machine Learning
+- Data Science
+- Face Recognition
+- Streamlit
+- XAI
+
+🏆 Achievements
+
+- 🥇 Winner — BIT Mesra Hackathon
+- 📄 Published Research Paper (IJEDR 2026)
+- 🔬 Research Intern @ BIT Mesra
+
+⚡ Fun Fact
+
+> "I love converting research ideas into real-world AI applications."
+
+---
+
+# 🌐 Connect With Me
+
+<p align="center">
+
+<a href="https://linkedin.com/in/bishnu-kr">
+<img src="https://skillicons.dev/icons?i=linkedin"/>
+</a>
+
+<a href="mailto:bishnukrbit2003@gmail.com">
+<img src="https://skillicons.dev/icons?i=gmail"/>
+</a>
+
+<a href="https://github.com/Bishnu0001">
+<img src="https://skillicons.dev/icons?i=github"/>
+</a>
+
+</p>
+
+---
+
+# 🚀 Tech Stack
+
+<p align="center">
+
+<img src="https://skillicons.dev/icons?i=python,java,tensorflow,pytorch,sklearn,opencv,fastapi,flask,docker,mysql,git,github,vscode"/>
+
+</p>
+
+---
+
+# 📊 GitHub Statistics
+
+<p align="center">
+
+<img height="180em" src="https://github-readme-stats.vercel.app/api?username=Bishnu0001&show_icons=true&theme=tokyonight&hide_border=true"/>
+
+<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Bishnu0001&layout=compact&theme=tokyonight&hide_border=true"/>
+
+</p>
+
+---
+
+# 🔥 GitHub Streak
+
+<p align="center">
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=Bishnu0001&theme=tokyonight&hide_border=true"/>
+
+</p>
+
+---
+
+# 📈 Contribution Graph
+
+<p align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Bishnu0001&theme=tokyo-night"/>
+
+</p>
+
+---
+
+# 🏆 GitHub Trophies
+
+<p align="center">
+
+<img src="https://github-profile-trophy.vercel.app/?username=Bishnu0001&theme=algolia&column=4&margin-w=15&margin-h=15"/>
+
+</p>
+
+---
+
+# ⭐ Featured Projects
+
+| Project | Description |
+|---------|-------------|
+| 🎯 BIT-MESRA-AI-ATTENDANCE | AI-powered Face Recognition Attendance System |
+| 💳 CreditWise Loan System | Machine Learning Loan Approval Prediction |
+| ❤️ Heart Disease Prediction | Logistic Regression Healthcare Model |
+| 💰 Medical Insurance Prediction | Regression-based Cost Prediction |
+| 🔬 Explainable AI JIT Prediction | XGBoost + SHAP Research Project |
+
+---
+
+# 💼 Research Interests
+
+```
+Machine Learning
+Deep Learning
+Explainable AI
+Computer Vision
+Natural Language Processing
+Software Engineering
+Predictive Analytics
+```
+
+---
+
+# 🎯 2026 Goals
+
+✅ Publish More Research Papers
+
+✅ Contribute to Open Source
+
+✅ Learn MLOps
+
+✅ Crack AI Engineer Role
+
+✅ Build Production AI Applications
+
+---
+
+# 🐍 Contribution Snake
+
+<p align="center">
+
+<img src="https://raw.githubusercontent.com/Bishnu0001/Bishnu0001/output/github-contribution-grid-snake-dark.svg">
+
+</p>
+
+---
+
+<p align="center">
+
+<img src="https://komarev.com/ghpvc/?username=Bishnu0001&label=Profile%20Views&color=0e75b6&style=for-the-badge">
+
+</p>
+
+<h2 align="center">
+
+⭐ Thanks for visiting my profile ⭐
+
+</h2>
