@@ -99,34 +99,12 @@ AI Engineer • Research Intern @ BIT Mesra • MCA Student • Machine Learning
 </p>
 
 ---
+# 📚 Publications
 
-# 🔥 GitHub Streak
-
-<p align="center">
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=Bishnu0001&theme=tokyonight&hide_border=true"/>
-
-</p>
-
----
-
-# 📈 Contribution Graph
-
-<p align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Bishnu0001&theme=tokyo-night"/>
-
-</p>
-
----
-
-# 🏆 GitHub Trophies
-
-<p align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=Bishnu0001&theme=algolia&column=4&margin-w=15&margin-h=15"/>
-
-</p>
+| Year | Publication | Journal | Status |
+|------|-------------|----------|--------|
+| 2026 | AI-based face recognition for automated attendance management: A three-tier architecture approach | IJEDR | ✅ Published |
+| 2026 |  Explainable AI-based JIT software defect prediction system | Conference/Journal | 🚀 Under Review |
 
 ---
 
@@ -169,7 +147,11 @@ Predictive Analytics
 ✅ Build Production AI Applications
 
 ---
+<p align="center">
 
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2C5364,50:203A43,100:0F2027&height=120&section=footer"/>
+
+</p>
 
 
 ---
