@@ -12,15 +12,33 @@
 
 <img src="https://i.giphy.com/media/KAq5w47R9rmTuvWOWa/giphy.webp" width="62" alt="Animated Python logo"> <img src="https://skillicons.dev/icons?i=java,mysql,sqlite" height="48" alt="Java, MySQL, SQLite">
 
-#### Machine learning and computer vision
+**Languages** · Python · SQL · Java
 
-<img src="https://skillicons.dev/icons?i=sklearn,tensorflow,pytorch,opencv" alt="scikit-learn, TensorFlow, PyTorch, OpenCV">
+**Databases** · MySQL · SQLite · Vector databases
 
-#### Development tools
+#### Backend and APIs
 
-<img src="https://skillicons.dev/icons?i=git,github,docker,fastapi,vscode" alt="Git, GitHub, Docker, FastAPI, VS Code">
+<img src="https://skillicons.dev/icons?i=fastapi,flask" height="46" alt="FastAPI and Flask">
+
+FastAPI · Flask · RESTful APIs · Streamlit
 
 <br clear="both">
+
+| Specialty | Technologies and skills |
+| :--- | :--- |
+| **Generative AI** | Large language models (LLMs) · Prompt engineering · Retrieval-augmented generation (RAG) · Embeddings |
+| **AI agents** | AI agents · Agentic workflows · Model Context Protocol (MCP) · LangChain · LangGraph · LangSmith |
+| **Data science** | NumPy · pandas · Jupyter Notebook · Data preprocessing · Feature engineering |
+| **Machine learning** | scikit-learn · XGBoost · SHAP · SMOTE · SVM · Cross-validation |
+| **Deep learning and computer vision** | TensorFlow · Keras · PyTorch · CNNs · RNNs · LSTMs · OpenCV · Dlib |
+| **DevOps and tools** | Git · GitHub · Docker · Kubernetes · CI/CD · Streamlit Community Cloud · VS Code |
+| **Engineering practices** | Object-oriented programming (OOP) · Agile · Debugging · Testing |
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=sklearn,tensorflow,pytorch,opencv" height="42" alt="Machine learning and computer vision tools">
+  &nbsp;
+  <img src="https://skillicons.dev/icons?i=git,github,docker,kubernetes,vscode" height="42" alt="Development and deployment tools">
+</p>
 
 <img src="https://komarev.com/ghpvc/?username=Bishnu0001&amp;label=Profile%20views&amp;color=0e75b6&amp;style=flat" alt="Profile views">
 
