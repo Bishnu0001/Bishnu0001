@@ -1,4 +1,4 @@
-[![Bishnu Kumar · Data Analytics and Machine Learning](./focus.svg)](https://www.linkedin.com/in/bishnu-kr/)
+[![Bishnu Kumar · Data Science, Machine Learning, Data Analytics and Computer Vision](./focus.svg)](https://www.linkedin.com/in/bishnu-kr/)
 
 <h3 align="center">I'm an MCA student at BIT Mesra. I build interactive dashboards and use machine learning to explain patterns in data.</h3>
 
@@ -47,4 +47,12 @@
 
 I used the ApacheJIT dataset to predict whether a code change might introduce a defect. I trained an XGBoost model and used SHAP to show how individual software quality metrics influenced each prediction.
 
-**Publication** · [AI-based face recognition for automated attendance management: A three-tier architecture approach](https://doi.org/10.56975/ijedr.v14i3.308795) · IJEDR, July 2026
+![Publications](./publications.svg)
+
+### [AI-based face recognition for automated attendance management: A three-tier architecture approach](https://doi.org/10.56975/ijedr.v14i3.308795)
+
+**IJEDR** · Volume 14, Issue 3 · July 2026
+
+The paper describes how a three-tier attendance system uses Dlib to extract facial features, an SVM to identify students and MySQL to record attendance.
+
+[Read the paper ↗](https://doi.org/10.56975/ijedr.v14i3.308795) &nbsp; · &nbsp; [View the code](https://github.com/Bishnu0001/BIT-MESRA-AI-ATTENDANCE)
