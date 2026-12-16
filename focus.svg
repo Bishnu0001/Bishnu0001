@@ -1,11 +1,28 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 42" width="560" height="42">
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="310" viewBox="0 0 1100 310">
+<title>Bishnu Kumar</title>
+<defs>
+<linearGradient id="bg" x2="1" y2=".35"><stop stop-color="#060f25"/><stop offset=".56" stop-color="#11264b"/><stop offset="1" stop-color="#32236b"/></linearGradient>
+<linearGradient id="ink"><stop stop-color="#2de5ff" stop-opacity="0"/><stop offset=".58" stop-color="#36e6fa"/><stop offset="1" stop-color="#b095ff"/></linearGradient>
+<radialGradient id="light"><stop stop-color="#00d6f5" stop-opacity=".36"/><stop offset="1" stop-color="#00d6f5" stop-opacity="0"/></radialGradient>
+<pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="12" cy="12" r="1" fill="#99dffa" opacity=".18"/></pattern>
+</defs>
 <style>
-text{fill:#168aad;font:bold 18px monospace}
+text{font-family:'Segoe UI',Arial,sans-serif;fill:white}
 @media(prefers-reduced-motion:no-preference){
-#mask{animation:type 8s steps(49) infinite}
-@keyframes type{0%{width:0}55%,94%{width:560px}100%{width:0}}
+.glow{animation:drift 10s ease-in-out infinite alternate}
+.flow{animation:flow 14s ease-in-out infinite alternate}
+.spark{stroke-dasharray:3 28;animation:run 14s linear infinite}
+@keyframes drift{to{transform:translate(-290px,24px)}}
+@keyframes flow{to{transform:translate(-92px,8px)}}
+@keyframes run{to{stroke-dashoffset:-310}}
 }
 </style>
-<clipPath id="line"><rect id="mask" width="560" height="42"/></clipPath>
-<text x="280" y="28" text-anchor="middle" clip-path="url(#line)" textLength="534" lengthAdjust="spacingAndGlyphs">Data Analytics • Machine Learning • Computer Vision</text>
-</svg>
+<rect width="100%" height="100%" rx="18" fill="url(#bg)"/>
+<rect width="100%" height="100%" rx="18" fill="url(#dots)"/>
+<ellipse class="glow" cx="904" cy="179.79999999999998" rx="330" ry="279.0" fill="url(#light)"/>
+<g class="flow" fill="none" stroke="url(#ink)"><path d="M435,350.3 C620,322.4 686,15.5 850,86.8 C980,155.0 1050,319.3 1220,142.6" opacity="0.26" stroke-width=".95"/><path d="M435,350.3 C620,316.9 686,25.5 850,92.6 C980,158.4 1050,307.7 1220,140.1" opacity="0.27" stroke-width=".95"/><path class="spark" d="M435,350.3 C620,316.9 686,25.5 850,92.6 C980,158.4 1050,307.7 1220,140.1" stroke-width="3" stroke-linecap="round"/><path d="M435,350.3 C620,311.4 686,35.5 850,98.4 C980,161.8 1050,296.1 1220,137.6" opacity="0.29" stroke-width=".95"/><path d="M435,350.3 C620,305.9 686,45.5 850,104.2 C980,165.2 1050,284.5 1220,135.1" opacity="0.30" stroke-width=".95"/><path d="M435,350.3 C620,300.4 686,55.5 850,110.0 C980,168.6 1050,272.9 1220,132.6" opacity="0.32" stroke-width=".95"/><path d="M435,350.3 C620,294.9 686,65.5 850,115.8 C980,172.0 1050,261.3 1220,130.1" opacity="0.33" stroke-width=".95"/><path d="M435,350.3 C620,289.4 686,75.5 850,121.6 C980,175.4 1050,249.7 1220,127.6" opacity="0.35" stroke-width=".95"/><path d="M435,350.3 C620,283.9 686,85.5 850,127.4 C980,178.8 1050,238.1 1220,125.1" opacity="0.36" stroke-width=".95"/><path d="M435,350.3 C620,278.4 686,95.5 850,133.2 C980,182.2 1050,226.5 1220,122.6" opacity="0.37" stroke-width=".95"/><path d="M435,350.3 C620,272.9 686,105.5 850,139.0 C980,185.6 1050,214.9 1220,120.1" opacity="0.39" stroke-width=".95"/><path d="M435,350.3 C620,267.4 686,115.5 850,144.8 C980,189.0 1050,203.3 1220,117.6" opacity="0.40" stroke-width=".95"/><path d="M435,350.3 C620,261.9 686,125.5 850,150.6 C980,192.4 1050,191.7 1220,115.1" opacity="0.42" stroke-width=".95"/><path d="M435,350.3 C620,256.4 686,135.5 850,156.4 C980,195.8 1050,180.1 1220,112.6" opacity="0.43" stroke-width=".95"/><path d="M435,350.3 C620,250.9 686,145.5 850,162.2 C980,199.2 1050,168.5 1220,110.1" opacity="0.44" stroke-width=".95"/><path d="M435,350.3 C620,245.4 686,155.5 850,168.0 C980,202.6 1050,156.9 1220,107.6" opacity="0.46" stroke-width=".95"/><path d="M435,350.3 C620,239.9 686,165.5 850,173.8 C980,206.0 1050,145.3 1220,105.1" opacity="0.47" stroke-width=".95"/><path d="M435,350.3 C620,234.4 686,175.5 850,179.6 C980,209.4 1050,133.7 1220,102.6" opacity="0.49" stroke-width=".95"/><path class="spark" d="M435,350.3 C620,234.4 686,175.5 850,179.6 C980,209.4 1050,133.7 1220,102.6" stroke-width="3" stroke-linecap="round"/><path d="M435,350.3 C620,228.9 686,185.5 850,185.4 C980,212.8 1050,122.1 1220,100.1" opacity="0.50" stroke-width=".95"/><path d="M435,350.3 C620,223.4 686,195.5 850,191.2 C980,216.2 1050,110.5 1220,97.6" opacity="0.52" stroke-width=".95"/><path d="M435,350.3 C620,217.9 686,205.5 850,197.0 C980,219.6 1050,98.9 1220,95.1" opacity="0.53" stroke-width=".95"/><path d="M435,350.3 C620,212.4 686,215.5 850,202.8 C980,223.0 1050,87.3 1220,92.6" opacity="0.54" stroke-width=".95"/><path d="M435,350.3 C620,206.9 686,225.5 850,208.6 C980,226.4 1050,75.7 1220,90.1" opacity="0.56" stroke-width=".95"/><path d="M435,350.3 C620,201.4 686,235.5 850,214.4 C980,229.8 1050,64.1 1220,87.6" opacity="0.57" stroke-width=".95"/><path d="M435,350.3 C620,195.9 686,245.5 850,220.2 C980,233.2 1050,52.5 1220,85.1" opacity="0.59" stroke-width=".95"/><path d="M435,350.3 C620,190.4 686,255.5 850,226.0 C980,236.6 1050,40.9 1220,82.6" opacity="0.60" stroke-width=".95"/><path d="M435,350.3 C620,184.9 686,265.5 850,231.8 C980,240.0 1050,29.3 1220,80.1" opacity="0.61" stroke-width=".95"/><path d="M435,350.3 C620,179.4 686,275.5 850,237.6 C980,243.4 1050,17.7 1220,77.6" opacity="0.63" stroke-width=".95"/><path d="M435,350.3 C620,173.9 686,285.5 850,243.4 C980,246.8 1050,6.1 1220,75.1" opacity="0.64" stroke-width=".95"/><path d="M435,350.3 C620,168.4 686,295.5 850,249.2 C980,250.2 1050,-5.5 1220,72.6" opacity="0.66" stroke-width=".95"/><path d="M435,350.3 C620,162.9 686,305.5 850,255.0 C980,253.6 1050,-17.1 1220,70.1" opacity="0.67" stroke-width=".95"/><path d="M435,350.3 C620,157.4 686,315.5 850,260.8 C980,257.0 1050,-28.7 1220,67.6" opacity="0.69" stroke-width=".95"/><path class="spark" d="M435,350.3 C620,157.4 686,315.5 850,260.8 C980,257.0 1050,-28.7 1220,67.6" stroke-width="3" stroke-linecap="round"/><path d="M435,350.3 C620,151.9 686,325.5 850,266.6 C980,260.4 1050,-40.3 1220,65.1" opacity="0.70" stroke-width=".95"/></g><g transform="translate(55 0)">
+<circle cx="6" cy="65" r="5" fill="#50e8db"/>
+<text x="25" y="71" font-size="18" letter-spacing="3" style="fill:#86f4eb">MCA  /  BIT MESRA</text>
+<text y="157" font-size="78" font-weight="700" letter-spacing="-3">Bishnu Kumar</text>
+<text y="208" font-size="28" style="fill:#dbeaff">Data Analytics &amp; Machine Learning</text>
+<text y="260" font-size="21" style="fill:#89e8f5">Python  ·  SQL  ·  Power BI  ·  Computer Vision</text></g></svg>

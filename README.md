@@ -1,16 +1,12 @@
-<h1 align="center">Hi 👋, I'm <a href="https://www.linkedin.com/in/bishnu-kr/">Bishnu Kumar</a></h1>
-
-<p align="center"><img src="./focus.svg" width="560" alt="Data Analytics • Machine Learning • Computer Vision"></p>
+[![Bishnu Kumar · Data Analytics and Machine Learning](./focus.svg)](https://www.linkedin.com/in/bishnu-kr/)
 
 <h3 align="center">I'm an MCA student at BIT Mesra. I build interactive dashboards and use machine learning to explain patterns in data.</h3>
 
-### Let's connect
-
 [**View my résumé**](https://github.com/Bishnu0001/bishnu-kumar-portfolio/blob/main/static/resume.pdf) &nbsp; · &nbsp; [LinkedIn](https://www.linkedin.com/in/bishnu-kr/) &nbsp; · &nbsp; [Email me](mailto:bishnukrbit2003@gmail.com)
 
-<img align="right" width="48%" src="https://raw.githubusercontent.com/mikonoid/mikonoid/main/images/gifs/coder3.gif" alt="Animated illustration of a developer coding">
+![Languages and tools](./skills.svg)
 
-### Languages and tools
+<img align="right" width="48%" src="https://raw.githubusercontent.com/mikonoid/mikonoid/main/images/gifs/coder3.gif" alt="Animated illustration of a developer coding">
 
 #### Programming and databases
 
@@ -37,7 +33,7 @@
 
 <a href="https://www.linkedin.com/in/bishnu-kr/"><img src="https://skillicons.dev/icons?i=linkedin" alt="LinkedIn"></a> &nbsp; <a href="mailto:bishnukrbit2003@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" alt="Email Bishnu"></a>
 
-## Selected projects
+![Selected projects](./projects.svg)
 
 | Project | What I built | Explore |
 | :--- | :--- | :--- |
@@ -45,7 +41,7 @@
 | **Restaurant analytics**<br>Power BI · DAX · Python | Analyzed **200,000 orders** and built a dashboard to compare order volume, order value and delivery performance by year and order status. | [Dashboard](https://bishnu0001.github.io/restaurant-analytics-demo/) · [Code](https://github.com/Bishnu0001/restaurant-analytics-demo) |
 | **BIT Mesra attendance**<br>Streamlit · MySQL · Dlib | Built a face recognition app for **200+ students**. The app uses an SVM to identify students from facial features and logs attendance in MySQL. | [Demo](https://bit-mesra-attendence.streamlit.app/) · [Code](https://github.com/Bishnu0001/BIT-MESRA-AI-ATTENDANCE) |
 
-## Research at BIT Mesra
+![Research at BIT Mesra](./research.svg)
 
 **Research intern · November 2025 – June 2026**
 
