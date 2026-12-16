@@ -1,170 +1,30 @@
-<h1 align="center">
-Hi 👋, I'm Bishnu Kumar
-</h1>
-
-<h3 align="center">
-AI Engineer • Research Intern @ BIT Mesra • MCA Student • Machine Learning Enthusiast
-</h3>
-
+<h1 align="center">Bishnu Kumar</h1>
 <p align="center">
-<img src="https://readme-typing-svg.herokuapp.com?font=Poppins&size=28&duration=3000&pause=1000&color=00F72D&center=true&vCenter=true&width=800&lines=Artificial+Intelligence+Engineer;Machine+Learning+Developer;Research+Intern+at+BIT+Mesra;Published+Research+Author;Computer+Vision+%7C+NLP+%7C+Deep+Learning;Always+Learning+New+Technologies" />
+  <strong>Data Analytics &amp; Machine Learning</strong> · MCA student at BIT Mesra<br>
+  SQL · Python · Power BI · scikit-learn
+</p>
+<p align="center">
+  <a href="https://github.com/Bishnu0001/bishnu-kumar-portfolio/blob/main/static/resume.pdf"><strong>View résumé</strong></a> &nbsp; / &nbsp;
+  <a href="https://www.linkedin.com/in/bishnu-kr/">LinkedIn</a> &nbsp; / &nbsp;
+  <a href="mailto:bishnukrbit2003@gmail.com">Email me</a>
 </p>
 
----
+I build dashboards and predictive models to answer questions like **when do emergency departments see the longest waits?** and **which changes make a software defect more likely?**
 
-# 💫 About Me
+I won **first place at BIT Mesra’s college hackathon** and published [a paper on automated attendance](https://doi.org/10.56975/ijedr.v14i3.308795) in IJEDR.
 
-<img align="right" width="320" src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExdjQ5cnM4ZnNoNWl4Nm9ld3FjNmIwaWFtb3V2dGQ3a25vb3hwbGNsYiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/l378c04F2fjeZ7vH2/giphy.gif">
+## Selected projects
 
-🔭 Currently working on
+| Project | What I built | Explore |
+| :--- | :--- | :--- |
+| **Hospital operations**<br>SQL · Python | Analyzed **46,228 emergency visits** and **15,396 admissions** from a synthetic dataset. Checked monthly totals against the source and built filters to compare wait times and stays over four hours. | [Dashboard](https://bishnu0001.github.io/hospital-operations-dashboard/) · [Code](https://github.com/Bishnu0001/hospital-operations-dashboard) |
+| **Restaurant analytics**<br>Power BI · DAX · Python | Analyzed **200,000 orders** and built a dashboard to compare order volume, order value and delivery performance by year and order status. | [Dashboard](https://bishnu0001.github.io/restaurant-analytics-demo/) · [Code](https://github.com/Bishnu0001/restaurant-analytics-demo) |
+| **BIT Mesra attendance**<br>Streamlit · MySQL · Dlib | Built a face recognition app for **200+ students**. The app uses an SVM to identify students from facial features and logs attendance in MySQL. | [Demo](https://bit-mesra-attendence.streamlit.app/) · [Code](https://github.com/Bishnu0001/BIT-MESRA-AI-ATTENDANCE) |
 
-- Explainable AI-based Software Defect Prediction
-- XGBoost + SHAP
-- Machine Learning Research
+## Research at BIT Mesra
 
-🌱 Currently Learning
+**Research intern · November 2025 – June 2026**
 
-- Deep Learning
-- MLOps
-- FastAPI
-- Docker
-- LLM Applications
+I used the ApacheJIT dataset to predict whether a code change might introduce a defect. I trained an XGBoost model and used SHAP to show how individual software quality metrics influenced each prediction.
 
-👯 Looking to collaborate on
-
-- AI
-- Machine Learning
-- Open Source
-- Computer Vision
-
-💬 Ask me about
-
-- Python
-- Machine Learning
-- Data Science
-- Face Recognition
-- Streamlit
-- XAI
-
-🏆 Achievements
-
-- 🥇 Winner — BIT Mesra Hackathon
-- 📄 Published Research Paper (IJEDR 2026)
-- 🔬 Research Intern @ BIT Mesra
-
-⚡ Fun Fact
-
-> "I love converting research ideas into real-world AI applications."
-
----
-
-# 🌐 Connect With Me
-
-<p align="center">
-
-<a href="https://linkedin.com/in/bishnu-kr">
-<img src="https://skillicons.dev/icons?i=linkedin"/>
-</a>
-
-<a href="mailto:bishnukrbit2003@gmail.com">
-<img src="https://skillicons.dev/icons?i=gmail"/>
-</a>
-
-<a href="https://github.com/Bishnu0001">
-<img src="https://skillicons.dev/icons?i=github"/>
-</a>
-
-</p>
-
----
-
-# 🚀 Tech Stack
-
-<p align="center">
-
-<img src="https://skillicons.dev/icons?i=python,java,tensorflow,pytorch,sklearn,opencv,fastapi,flask,docker,mysql,git,github,vscode"/>
-
-</p>
-
----
-
-# 📊 GitHub Statistics
-
-<p align="center">
-
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=Bishnu0001&show_icons=true&theme=tokyonight&hide_border=true"/>
-
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Bishnu0001&layout=compact&theme=tokyonight&hide_border=true"/>
-
-</p>
-
----
-# 📚 Publications
-
-| Year | Publication | Journal | Status |
-|------|-------------|----------|--------|
-| 2026 | AI-based face recognition for automated attendance management: A three-tier architecture approach | IJEDR | ✅ Published |
-| 2026 |  Explainable AI-based JIT software defect prediction system | Conference/Journal | 🚀 Under Review |
-
----
-
-# ⭐ Featured Projects
-
-| Project | Description |
-|---------|-------------|
-| 🎯 BIT-MESRA-AI-ATTENDANCE | AI-powered Face Recognition Attendance System |
-| 💳 CreditWise Loan System | Machine Learning Loan Approval Prediction |
-| ❤️ Heart Disease Prediction | Logistic Regression Healthcare Model |
-| 💰 Medical Insurance Prediction | Regression-based Cost Prediction |
-| 🔬 Explainable AI JIT Prediction | XGBoost + SHAP Research Project |
-
----
-
-# 💼 Research Interests
-
-```
-Machine Learning
-Deep Learning
-Explainable AI
-Computer Vision
-Natural Language Processing
-Software Engineering
-Predictive Analytics
-```
-
----
-
-# 🎯 2026 Goals
-
-✅ Publish More Research Papers
-
-✅ Contribute to Open Source
-
-✅ Learn MLOps
-
-✅ Crack AI Engineer Role
-
-✅ Build Production AI Applications
-
----
-<p align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2C5364,50:203A43,100:0F2027&height=120&section=footer"/>
-
-</p>
-
-
----
-
-<p align="center">
-
-<img src="https://komarev.com/ghpvc/?username=Bishnu0001&label=Profile%20Views&color=0e75b6&style=for-the-badge">
-
-</p>
-
-<h2 align="center">
-
-⭐ Thanks for visiting my profile ⭐
-
-</h2>
-
+**Publication** · [AI-based face recognition for automated attendance management: A three-tier architecture approach](https://doi.org/10.56975/ijedr.v14i3.308795) · IJEDR, July 2026
