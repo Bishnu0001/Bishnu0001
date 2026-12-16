@@ -1,6 +1,6 @@
-[![Bishnu Kumar · Data Science, Machine Learning, Data Analytics and Computer Vision](./focus.svg)](https://www.linkedin.com/in/bishnu-kr/)
+[![Bishnu Kumar · Software Developer · Data Science and Machine Learning](./focus.svg)](https://www.linkedin.com/in/bishnu-kr/)
 
-<h3 align="center">I'm an MCA student at BIT Mesra. I build interactive dashboards and use machine learning to explain patterns in data.</h3>
+<p align="center">I build data dashboards, machine learning models and computer vision applications.</p>
 
 [**View my résumé**](https://github.com/Bishnu0001/bishnu-kumar-portfolio/blob/main/static/resume.pdf) &nbsp; · &nbsp; [LinkedIn](https://www.linkedin.com/in/bishnu-kr/) &nbsp; · &nbsp; [Email me](mailto:bishnukrbit2003@gmail.com)
 
@@ -8,13 +8,15 @@
 
 <img align="right" width="48%" src="https://raw.githubusercontent.com/mikonoid/mikonoid/main/images/gifs/coder3.gif" alt="Animated illustration of a developer coding">
 
-#### Programming and databases
+#### Programming languages
 
-<img src="https://i.giphy.com/media/KAq5w47R9rmTuvWOWa/giphy.webp" width="62" alt="Animated Python logo"> <img src="https://skillicons.dev/icons?i=java,mysql,sqlite" height="48" alt="Java, MySQL, SQLite">
+<img src="./languages.svg" width="330" alt="Python, SQL and Java">
 
-**Languages** · Python · SQL · Java
+#### Databases
 
-**Databases** · MySQL · SQLite · Vector databases
+<img src="https://skillicons.dev/icons?i=mysql,sqlite" height="42" alt="MySQL and SQLite">
+
+MySQL · SQLite · Vector databases
 
 #### Backend and APIs
 
