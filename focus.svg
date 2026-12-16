@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 42" width="560" height="42">
+<style>
+text{fill:#168aad;font:bold 18px monospace}
+@media(prefers-reduced-motion:no-preference){
+#mask{animation:type 8s steps(49) infinite}
+@keyframes type{0%{width:0}55%,94%{width:560px}100%{width:0}}
+}
+</style>
+<clipPath id="line"><rect id="mask" width="560" height="42"/></clipPath>
+<text x="280" y="28" text-anchor="middle" clip-path="url(#line)" textLength="534" lengthAdjust="spacingAndGlyphs">Data Analytics • Machine Learning • Computer Vision</text>
+</svg>

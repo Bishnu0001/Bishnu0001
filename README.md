@@ -1,17 +1,41 @@
-<h1 align="center">Bishnu Kumar</h1>
-<p align="center">
-  <strong>Data Analytics &amp; Machine Learning</strong> · MCA student at BIT Mesra<br>
-  SQL · Python · Power BI · scikit-learn
-</p>
-<p align="center">
-  <a href="https://github.com/Bishnu0001/bishnu-kumar-portfolio/blob/main/static/resume.pdf"><strong>View résumé</strong></a> &nbsp; / &nbsp;
-  <a href="https://www.linkedin.com/in/bishnu-kr/">LinkedIn</a> &nbsp; / &nbsp;
-  <a href="mailto:bishnukrbit2003@gmail.com">Email me</a>
-</p>
+<h1 align="center">Hi 👋, I'm <a href="https://www.linkedin.com/in/bishnu-kr/">Bishnu Kumar</a></h1>
 
-I build dashboards and predictive models to answer questions like **when do emergency departments see the longest waits?** and **which changes make a software defect more likely?**
+<p align="center"><img src="./focus.svg" width="560" alt="Data Analytics • Machine Learning • Computer Vision"></p>
 
-I won **first place at BIT Mesra’s college hackathon** and published [a paper on automated attendance](https://doi.org/10.56975/ijedr.v14i3.308795) in IJEDR.
+<h3 align="center">I'm an MCA student at BIT Mesra. I build interactive dashboards and use machine learning to explain patterns in data.</h3>
+
+### Let's connect
+
+[**View my résumé**](https://github.com/Bishnu0001/bishnu-kumar-portfolio/blob/main/static/resume.pdf) &nbsp; · &nbsp; [LinkedIn](https://www.linkedin.com/in/bishnu-kr/) &nbsp; · &nbsp; [Email me](mailto:bishnukrbit2003@gmail.com)
+
+<img align="right" width="48%" src="https://raw.githubusercontent.com/mikonoid/mikonoid/main/images/gifs/coder3.gif" alt="Animated illustration of a developer coding">
+
+### Languages and tools
+
+#### Programming and databases
+
+<img src="https://i.giphy.com/media/KAq5w47R9rmTuvWOWa/giphy.webp" width="62" alt="Animated Python logo"> <img src="https://skillicons.dev/icons?i=java,mysql,sqlite" height="48" alt="Java, MySQL, SQLite">
+
+#### Machine learning and computer vision
+
+<img src="https://skillicons.dev/icons?i=sklearn,tensorflow,pytorch,opencv" alt="scikit-learn, TensorFlow, PyTorch, OpenCV">
+
+#### Development tools
+
+<img src="https://skillicons.dev/icons?i=git,github,docker,fastapi,vscode" alt="Git, GitHub, Docker, FastAPI, VS Code">
+
+<br clear="both">
+
+<img src="https://komarev.com/ghpvc/?username=Bishnu0001&amp;label=Profile%20views&amp;color=0e75b6&amp;style=flat" alt="Profile views">
+
+- 🏆 I won **first place** at BIT Mesra’s college hackathon.
+- 📊 I use **SQL, Python and Power BI** to explore hospital operations and restaurant delivery trends.
+- 🔬 My research focuses on **explainable AI** and software defect prediction.
+- 🤝 I’m interested in collaborating on **machine learning and computer vision** projects.
+
+### Connect with me
+
+<a href="https://www.linkedin.com/in/bishnu-kr/"><img src="https://skillicons.dev/icons?i=linkedin" alt="LinkedIn"></a> &nbsp; <a href="mailto:bishnukrbit2003@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" alt="Email Bishnu"></a>
 
 ## Selected projects
 
